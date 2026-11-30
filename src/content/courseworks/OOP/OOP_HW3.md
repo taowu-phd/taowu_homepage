@@ -10,7 +10,7 @@ submit_link: "https://pan.hunnu.edu.cn/u/d/7c1ef522db5d420b986a/"
 #### 提交格式：
 
 ```
-学号_姓名_第7次随堂练习/
+学号_姓名_第3次作业/
   |- C++代码
     |- GeographicEntity.h
     |- GeographicEntity.cpp
@@ -20,7 +20,7 @@ submit_link: "https://pan.hunnu.edu.cn/u/d/7c1ef522db5d420b986a/"
     |- Point.java
     |- ...
 
-例：2025xxxx_张三_第7次随堂练习/
+例：2025xxxx_张三_第3次作业/
   |- C++代码
     |- GeographicEntity.h
     |- GeographicEntity.cpp
