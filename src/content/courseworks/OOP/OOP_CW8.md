@@ -17,8 +17,8 @@ submit_link: "https://pan.hunnu.edu.cn/u/d/a75758895c5a4554af8f/"
     |- SafeArray.cpp
     |- ...
   |- Java代码
-    |- SafeArray.java
-    |- Tester.java
+    |- Human.java
+    |- AgeIllegalException.java
     |- ...
 
 例：2025xxxx_张三_第8次随堂练习/
@@ -27,8 +27,8 @@ submit_link: "https://pan.hunnu.edu.cn/u/d/a75758895c5a4554af8f/"
     |- SafeArray.cpp
     |- ...
   |- Java代码
-    |- SafeArray.java
-    |- Tester.java
+    |- Human.java
+    |- AgeIllegalException.java
     |- ...
 ```
 
